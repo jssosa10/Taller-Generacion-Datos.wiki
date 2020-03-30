@@ -30,3 +30,6 @@ En este caso es posible definir estrategias personalizadas para elementos y clav
 _@PodamExclude_
 
 6. Ejecutar métodos mientras se asignan datos a los POJO
+
+Factorias en PODAM:
+<img src="https://github.com/mtedone/podam/blob/develop/src/site/resources/uml/podam-architecture.png?raw=true">
